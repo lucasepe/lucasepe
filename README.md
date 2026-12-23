@@ -1,22 +1,26 @@
 # Luca Sepe
 
-I am a platform architect focused on Kubernetes APIs, controllers, control
-planes, and Go infrastructure software.
+## Independent Software Engineer & Architect
 
-I design and review systems where API contracts, reconciliation, ownership,
-and failure behavior need to remain understandable over time. My repositories
-and [technical books](https://leanpub.com/u/lucasepe) are public evidence of that work.
+*Technical Discovery · System Design · Architecture Reviews*
 
-I am available for fixed scope, primarily asynchronous architecture reviews:
-one bounded component or decision, a written assessment, prioritized next
-actions, and a structured handover.
+I help teams scope a first release, design APIs and review failure paths in distributed systems. I build Go libraries and backend services.
 
-Not available for full-time embedded consulting or open ended staff augmentation.
+At Krateo I designed and implemented
+core parts of four components. I worked on recovery after uncertain writes
+in provider-runtime and generated Kubernetes APIs from JSON Schema in crdgen.
+I wrote much of plumbing, including shared Go packages for request context,
+event delivery, caching and code generation. I designed and built Snowplow to resolve dependent REST calls and turn
+the results into portal widgets using jq.
 
-Based in Italy. Remote first.
+## System design and case studies
 
-## Professional profile
+I write independent architecture case studies on idempotency, failure recovery,
+API composition, schema evolution and knowledge retrieval.
 
-- [Platform Architecture Reviews](https://lucasepe.github.io/lucasepe/)
-- [One-page service brochure](professional-profile.pdf)
+Each study explains the constraints, compares design options and shows how
+to test the assumptions behind the proposed solution.
 
+[Technical books](https://leanpub.com/u/lucasepe) · [Consulting and case studies](https://lucasepe.dev) · luca.sepe@gmail.com
+
+[How I work](https://lucasepe.github.io/lucasepe/) · [One-page profile (PDF)](professional-profile.pdf)
