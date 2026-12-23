@@ -6,12 +6,9 @@
 
 I help teams scope a first release, design APIs and review failure paths in distributed systems. I build Go libraries and backend services.
 
-At Krateo I designed and implemented
-core parts of four components. I worked on recovery after uncertain writes
-in provider-runtime and generated Kubernetes APIs from JSON Schema in crdgen.
-I wrote much of plumbing, including shared Go packages for request context,
-event delivery, caching and code generation. I designed and built Snowplow to resolve dependent REST calls and turn
-the results into portal widgets using jq.
+At Krateo I designed and implemented core parts of four components. I worked on recovery after uncertain writes in `p`rovider-runtime and generated Kubernetes APIs from JSON Schema in `crdgen`.
+I wrote much of `plumbing`, including shared Go packages for request context,
+event delivery, caching and code generation. I designed and built `Snowplow` to resolve dependent REST calls and turn the results into portal widgets using `jq`.
 
 ## System design and case studies
 
